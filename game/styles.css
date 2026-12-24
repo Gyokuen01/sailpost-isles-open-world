@@ -1,0 +1,37 @@
+/* Sailpost Isles page frame: the whole game is drawn on one canvas. */
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: #17384a;
+  min-height: 100%;
+  font-family: "Trebuchet MS", "Segoe UI", Verdana, sans-serif;
+}
+
+#game-shell {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 12px;
+}
+
+#game-canvas {
+  width: min(1280px, 100%);
+  height: auto;
+  border-radius: 14px;
+  box-shadow: 0 18px 50px rgba(0, 0, 0, 0.45);
+  background: #79b5c9;
+  outline: none;
+}
+
+#fallback-note {
+  color: #cfe6ef;
+  font-size: 14px;
+  margin: 10px 0 0;
+}
